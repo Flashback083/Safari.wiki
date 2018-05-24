@@ -1,5 +1,5 @@
 ## **Overview**
-[Home](https://github.com/Flashback083/Safari/wiki)
+[**Home**](https://github.com/Flashback083/Safari/wiki)
 
 [**Changelog**](https://github.com/Flashback083/Safari/wiki/ChangeLog)
 

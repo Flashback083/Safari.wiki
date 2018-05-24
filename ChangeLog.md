@@ -1,2 +1,3 @@
-1.0 : 
-#First release of my plugin
+1.0 :
+
+First release of my plugin

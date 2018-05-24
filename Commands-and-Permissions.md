@@ -1,4 +1,6 @@
-In your main server : 
+In your main server :
+***
+
 
 /safariclaim (alias : /sclaim)
 Permission node : safari.command.safariclaim
@@ -9,3 +11,6 @@ In your safari server :
 /safarisend (alias : /ssend)
 Permission node : safari.command.safarisend
 Description : Allow your player to do /safarisend to send their pokemons to the database.
+***
+
+***

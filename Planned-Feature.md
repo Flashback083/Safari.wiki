@@ -3,3 +3,4 @@
 - Add feature to set clearinventory optionnal
 - Add a lang.conf file to trad the plugin
 - Add a config to set the item for catchrate token
+- Add the display timer in action bar ?

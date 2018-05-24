@@ -1,4 +1,4 @@
-In your main server :
+`In your main server :`
 
 /safariclaim (alias : /sclaim)
 Permission node : safari.command.safariclaim

@@ -1,3 +1,2 @@
 - Add feature to set safariball give optionnal
 - Add feature to set clearinventory optionnal
-- Edit give All pokemon at once instead of 1 by 1

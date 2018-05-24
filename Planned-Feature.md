@@ -1,3 +1,4 @@
 - Add custom kick message
 - Add feature to set safariball give optionnal
 - Add feature to set clearinventory optionnal
+- Add a lang.conf file to trad the plugin

@@ -1,2 +1,3 @@
+- Add a permission system do bypass the safari system, just to work on it.
 - Add feature to set safariball give optionnal
 - Add feature to set clearinventory optionnal

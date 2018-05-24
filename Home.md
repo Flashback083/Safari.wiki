@@ -2,7 +2,7 @@ Welcome to the Safari wiki!
 
 How install this awesome sidemod ?
 
-Prerequis : 
+Requirement : 
 - Mysql database
 - 2 servers 
 - Set false the 'enableWildAggression' in your pixelmon.hocon for your safari server

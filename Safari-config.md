@@ -8,6 +8,7 @@
 
 
 general {
+
     # Number of Safari ball you want give when a player join the safari (Max = 64) [range: 1 ~ 64, default: 30]
     I:"Safari Ball"=30
 

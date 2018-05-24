@@ -2,3 +2,4 @@
 - Add feature to set safariball give optionnal
 - Add feature to set clearinventory optionnal
 - Add a lang.conf file to trad the plugin
+- Add a config to set the item for catchrate token

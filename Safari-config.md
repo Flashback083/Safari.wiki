@@ -1,4 +1,3 @@
-{
 
     # Number of Safari ball you want give when a player join the safari (Max = 64) [range: 1 ~ 64, default: 30]
     I:"Safari Ball"=30
@@ -11,6 +10,5 @@
 
     # Set true if you want to give your player the chance to upgrade the catch rate of a pixelmon with right-click with a diamond [default: false]
     B:"Upgrade catch rate"=true
-}
 
 

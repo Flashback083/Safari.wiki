@@ -7,8 +7,8 @@
     # Put the item ID you want use for Catchuprate token [default: minecraft:coal]
     S:"Item ID"=minecraft:coal
 
-    # Do you want to use nucleus kit? Leave 'false' if not, else put the name of your kit! [default: false]
-    S:"Nucleus Kit support"=false
+    # Do you want to use nucleus kit? Leave 'none' if not, else put the name of your kit! [default: false]
+    S:"Nucleus Kit support"=none
 
     # Number of Safari ball you want give when a player join the safari (Max = 64) [range: 1 ~ 64, default: 30]
     I:"Safari Ball"=30
